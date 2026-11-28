@@ -9,7 +9,6 @@ import weightRoom2Img from "@/assets/facilities/weight-room-2.jpg";
 import hittrax1Img from "@/assets/facilities/hittrax-1.jpg";
 import hittrax2Img from "@/assets/facilities/hittrax-2.jpg";
 import pitchingLaneImg from "@/assets/facilities/pitching-lane.jpg";
-import turfTrainingImg from "@/assets/facilities/turf-training.jpg";
 import battingCageTeeImg from "@/assets/facilities/batting-cage-tee.jpg";
 import hittraxScreenImg from "@/assets/facilities/hittrax-screen.jpg";
 import rapsodoImg from "@/assets/rapsodo.jpg";
@@ -17,7 +16,10 @@ import turfFieldWideImg from "@/assets/facilities/turf-field-wide.jpg.asset.json
 import turfFieldScoreboardImg from "@/assets/facilities/turf-field-scoreboard.jpg.asset.json";
 import turfFieldBaseImg from "@/assets/facilities/turf-field-base.jpg.asset.json";
 import turfFieldBase2Img from "@/assets/facilities/turf-field-base-2.jpg.asset.json";
-import cageStrikeZoneImg from "@/assets/facilities/cage-strike-zone.jpg.asset.json";
+import pitchingCatcherTargetImg from "@/assets/facilities/pitching-catcher-target.webp.asset.json";
+import pitchingMoundCloseupImg from "@/assets/facilities/pitching-mound-closeup.webp.asset.json";
+import pitchingTunnelUpdatedImg from "@/assets/facilities/pitching-tunnel-updated.webp.asset.json";
+import pitchingCatcherTrainingImg from "@/assets/facilities/pitching-catcher-training.webp.asset.json";
 
 const SCHEDULE_URL = "https://thegrindtrainingcenter.myesoftplanner.com/auth/login";
 
@@ -34,7 +36,8 @@ const facilities = [
     size: "Professional Grade",
     description: "Our MLB-style pitching tunnel and pitching lab are one dedicated training area for pitching and catching development. The professional-grade space combines a full-length tunnel, multiple mounds and bullpens with velocity tracking and video analysis to help athletes refine their mechanics.",
     features: ["MLB-style design", "Full-length tunnel", "Professional mound", "Dedicated training space", "Multiple mounds", "Velocity tracking", "Video analysis", "Mechanics training"],
-    images: [turfTrainingImg, pitchingLaneImg, cageStrikeZoneImg.url],
+    images: [pitchingLaneImg, pitchingCatcherTargetImg.url, pitchingMoundCloseupImg.url, pitchingTunnelUpdatedImg.url, pitchingCatcherTrainingImg.url],
+    portraitGallery: true,
   },
   {
     title: "Batting Cages & HitTrax",
@@ -85,7 +88,19 @@ export default function Facilities() {
                 className={`grid lg:grid-cols-2 gap-8 items-center ${index % 2 === 1 ? "lg:flex-row-reverse" : ""}`}
               >
                 <div className={index % 2 === 1 ? "lg:order-2" : ""}>
-                  {facility.images.length === 1 ? (
+                  {facility.portraitGallery ? (
+                    <div className="grid grid-cols-2 gap-3">
+                      {facility.images.map((img, imgIndex) => (
+                        <div key={img} className={`rounded-lg overflow-hidden ${imgIndex === 0 ? "col-span-2 aspect-[4/3]" : "aspect-[2/3]"}`}>
+                          <img
+                            src={img}
+                            alt={`${facility.title} ${imgIndex + 1}`}
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  ) : facility.images.length === 1 ? (
                     <div className="rounded-lg overflow-hidden aspect-[4/3]">
                       <img 
                         src={facility.images[0]} 

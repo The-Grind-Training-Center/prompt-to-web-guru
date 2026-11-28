@@ -1,4 +1,5 @@
 - Meta pixel loads once site-wide via MetaPixelTracker in App (PageView per route); pages only call trackLead. Why: avoids double init/PageView.
+- Facilities supports a per-area portrait gallery with one overview and uncropped portrait proportions for supporting photos. Why: showcases tall pitching-area photos without changing other facility galleries.
 - The standalone past-due page remains unlinked and uses only the passkey-gated pastdue function with service-only, policy-free tables. Why: protects team account data without changing the public site.
 - Arrival attribution is captured before the router starts; both lead handlers share lib/attribution, shared lead forms additionally save immutable first-touch data only in the lead insert, and Telegram source formatting stays in a pure shared helper. Why: navigation must not erase lead origin or lengthen staff alerts.
 - Route metadata is managed once inside the router using a shared page registry; public sitemap entries mirror those routes. Why: navigation updates search metadata without packages or page-level duplication.
