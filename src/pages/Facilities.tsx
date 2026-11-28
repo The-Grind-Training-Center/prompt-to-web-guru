@@ -30,11 +30,11 @@ const facilities = [
     images: [turfFieldWideImg.url, turfFieldBaseImg.url, turfFieldBase2Img.url, turfFieldScoreboardImg.url, fieldInUseAsset.url],
   },
   {
-    title: "MLB Pitching Tunnel",
+    title: "MLB Pitching Tunnel & Pitching Lab",
     size: "Professional Grade",
-    description: "Train like the pros in our MLB-style pitching tunnel. This dedicated space features the same professional-grade setup used by Major League players for focused pitching and catching development.",
-    features: ["MLB-style design", "Full-length tunnel", "Professional mound", "Dedicated training space"],
-    images: [turfTrainingImg],
+    description: "Our MLB-style pitching tunnel and pitching lab are one dedicated training area for pitching and catching development. The professional-grade space combines a full-length tunnel, multiple mounds and bullpens with velocity tracking and video analysis to help athletes refine their mechanics.",
+    features: ["MLB-style design", "Full-length tunnel", "Professional mound", "Dedicated training space", "Multiple mounds", "Velocity tracking", "Video analysis", "Mechanics training"],
+    images: [turfTrainingImg, pitchingLaneImg, cageStrikeZoneImg.url],
   },
   {
     title: "Batting Cages & HitTrax",
@@ -49,13 +49,6 @@ const facilities = [
     description: "Our new Rapsodo baseball technology provides real-time analytics for pitching and hitting. Get instant feedback on spin rate, exit velocity, launch angle, and more to take your game to the next level.",
     features: ["Spin rate tracking", "Exit velocity analysis", "Launch angle data", "Session reports"],
     images: [rapsodoImg],
-  },
-  {
-    title: "Pitching Lab",
-    size: "Dedicated Area",
-    description: "Our pitching lab features multiple mounds and bullpens for focused pitching development with velocity tracking and mechanics analysis.",
-    features: ["Multiple mounds", "Velocity tracking", "Video analysis", "Mechanics training"],
-    images: [pitchingLaneImg, cageStrikeZoneImg.url],
   },
   {
     title: "Weight Room",
