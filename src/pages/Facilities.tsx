@@ -12,6 +12,8 @@ import pitchingLaneImg from "@/assets/facilities/pitching-lane.jpg";
 import battingCageTeeImg from "@/assets/facilities/batting-cage-tee.jpg";
 import hittraxScreenImg from "@/assets/facilities/hittrax-screen.jpg";
 import rapsodoImg from "@/assets/rapsodo.jpg";
+import rapsodoDeviceImg from "@/assets/facilities/rapsodo-device-turf.webp.asset.json";
+import rapsodoDisplayImg from "@/assets/facilities/rapsodo-analysis-display.webp.asset.json";
 import turfFieldWideImg from "@/assets/facilities/turf-field-wide.jpg.asset.json";
 import turfFieldScoreboardImg from "@/assets/facilities/turf-field-scoreboard.jpg.asset.json";
 import turfFieldBaseImg from "@/assets/facilities/turf-field-base.jpg.asset.json";
@@ -51,7 +53,7 @@ const facilities = [
     size: "Data-Driven Training",
     description: "Our new Rapsodo baseball technology provides real-time analytics for pitching and hitting. Get instant feedback on spin rate, exit velocity, launch angle, and more to take your game to the next level.",
     features: ["Spin rate tracking", "Exit velocity analysis", "Launch angle data", "Session reports"],
-    images: [rapsodoImg],
+    images: [rapsodoImg, rapsodoDeviceImg.url, rapsodoDisplayImg.url],
   },
   {
     title: "Weight Room",
@@ -129,7 +131,7 @@ export default function Facilities() {
                           className="w-full h-full object-cover"
                         />
                       </div>
-                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                      <div className={`grid grid-cols-2 ${facility.images.length > 3 ? "sm:grid-cols-4" : ""} gap-3`}>
                         {facility.images.slice(1).map((img, imgIndex) => (
                           <div key={img} className="rounded-lg overflow-hidden aspect-[4/3]">
                             <img
