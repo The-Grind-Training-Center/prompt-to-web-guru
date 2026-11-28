@@ -9,7 +9,6 @@ import bigLeaguerFlyer from "@/assets/flyers/big-leaguer.png";
 import littleBigLeaguerFlyer from "@/assets/flyers/little-big-leaguer.png";
 import jvBackstopFlyer from "@/assets/flyers/jv-backstop.png";
 import varsityBackstopFlyer from "@/assets/flyers/varsity-backstop.png";
-import proDefenseLabFlyer from "@/assets/flyers/pro-defense-lab.png";
 import winterWorkoutFlyer from "@/assets/flyers/winter-workout-program-2026.png.asset.json";
 import speedSchoolFlyer from "@/assets/flyers/speed-school-2026.png.asset.json";
 import firstStepFlyer from "@/assets/flyers/win-the-first-step-clinic-2026.png.asset.json";
@@ -49,11 +48,6 @@ const campFlyers = [
     title: "Big Leaguer Program",
     image: bigLeaguerFlyer,
     registrationUrl: "https://thegrindtrainingcenter.myesoftplanner.com/api/dashboard/?membership_id=1735f47d-4c9d-41af-93a1-dd1f23d63a0c"
-  },
-  {
-    title: "Pro Defense Lab",
-    image: proDefenseLabFlyer,
-    registrationUrl: "https://thegrindtrainingcenter.myesoftplanner.com/api/dashboard/?camp_class_id=de8b659c-0dec-449b-9f01-eccd69437b63"
   },
   {
     title: "The Backstop JV Catching Academy",
