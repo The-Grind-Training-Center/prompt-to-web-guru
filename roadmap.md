@@ -71,3 +71,7 @@
 - [x] Rebuild rentals, soccer field and cages as short form-first pages with unchanged lead logic
 - [x] Center the form card between the headline and the bottom review strip on all three pages
 - [x] Verify centering, strip pinning and photo loading at phone and desktop sizes without submissions or publishing
+
+## Camps and calendar updates
+- [x] Add Win the First Step clinic to the calendar every Sunday 2:30-4:00 PM from Dec 13 through 2027
+- [x] Remove Pro Defense Lab from the calendar

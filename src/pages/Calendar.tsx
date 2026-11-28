@@ -15,6 +15,8 @@ type RecurringEvent = {
   location: string;
   type: string;
   registrationUrl: string;
+  startDate?: string; // YYYY-MM-DD, first date the program runs
+  endDate?: string;   // YYYY-MM-DD, last date the program runs
 };
 
 // Static events for specific dates
@@ -82,15 +84,17 @@ const recurringEvents: RecurringEvent[] = [
     type: "Training",
     registrationUrl: "https://thegrindtrainingcenter.myesoftplanner.com/api/dashboard/?membership_id=b6ad033d-86a8-48af-94c4-b32436885d88"
   },
-  // Monday - Pro Defense Lab
+  // Sunday - Win the First Step Speed & Infield Clinic
   {
-    title: "Pro Defense Lab",
-    dayOfWeek: 1, // Monday
-    startTime: "6:00 PM",
-    endTime: "7:00 PM",
+    title: "Win the First Step Speed & Infield Clinic",
+    dayOfWeek: 0, // Sunday
+    startTime: "2:30 PM",
+    endTime: "4:00 PM",
     location: "The Grind Training Center",
-    type: "Training",
-    registrationUrl: "https://thegrindtrainingcenter.myesoftplanner.com/api/dashboard/?camp_class_id=de8b659c-0dec-449b-9f01-eccd69437b63"
+    type: "Clinic",
+    registrationUrl: "",
+    startDate: "2026-12-13",
+    endDate: "2027-12-31"
   },
   // Sunday - High School Workout Program
   {
@@ -283,6 +287,12 @@ export default function Calendar() {
       if (CLOSED_DATES.includes(format(day, 'yyyy-MM-dd'))) return;
       recurringEvents
         .filter(event => event.dayOfWeek === dayOfWeek)
+        .filter(event => {
+          const key = format(day, 'yyyy-MM-dd');
+          if (event.startDate && key < event.startDate) return false;
+          if (event.endDate && key > event.endDate) return false;
+          return true;
+        })
         .forEach((event, index) => {
           allEvents.push({
             id: `${format(day, 'yyyy-MM-dd')}-${event.title}-${index}`,
