@@ -101,7 +101,7 @@ export default function Facilities() {
                       ))}
                     </div>
                   ) : facility.images.length === 1 ? (
-                    <div className="rounded-lg overflow-hidden aspect-[4/3]">
+                    <div className="rounded-lg overflow-hidden aspect-video">
                       <img 
                         src={facility.images[0]} 
                         alt={facility.title}
@@ -120,56 +120,26 @@ export default function Facilities() {
                         </div>
                       ))}
                     </div>
-                  ) : facility.images.length <= 4 ? (
-                    <div className="grid grid-cols-2 gap-3">
-                      <div className="col-span-2 rounded-lg overflow-hidden aspect-video">
-                        <img 
-                          src={facility.images[0]} 
-                          alt={`${facility.title} 1`}
-                          className="w-full h-full object-cover"
-                        />
-                      </div>
-                      {facility.images.slice(1).map((img, imgIndex) => (
-                        <div key={imgIndex} className="rounded-lg overflow-hidden aspect-square">
-                          <img 
-                            src={img} 
-                            alt={`${facility.title} ${imgIndex + 2}`}
-                            className="w-full h-full object-cover"
-                          />
-                        </div>
-                      ))}
-                    </div>
                   ) : (
-                    <div className="grid grid-cols-3 gap-3">
-                      <div className="col-span-3 rounded-lg overflow-hidden aspect-video">
-                        <img 
-                          src={facility.images[0]} 
+                    <div className="space-y-3">
+                      <div className="rounded-lg overflow-hidden aspect-video">
+                        <img
+                          src={facility.images[0]}
                           alt={`${facility.title} 1`}
                           className="w-full h-full object-cover"
                         />
                       </div>
-                      {facility.images.slice(1, 4).map((img, imgIndex) => (
-                        <div key={imgIndex} className="rounded-lg overflow-hidden aspect-square">
-                          <img 
-                            src={img} 
-                            alt={`${facility.title} ${imgIndex + 2}`}
-                            className="w-full h-full object-cover"
-                          />
-                        </div>
-                      ))}
-                      {facility.images.length > 4 && (
-                        <div className="col-span-3 grid grid-cols-2 gap-3">
-                          {facility.images.slice(4).map((img, imgIndex) => (
-                            <div key={imgIndex} className="rounded-lg overflow-hidden aspect-video">
-                              <img 
-                                src={img} 
-                                alt={`${facility.title} ${imgIndex + 5}`}
-                                className="w-full h-full object-cover"
-                              />
-                            </div>
-                          ))}
-                        </div>
-                      )}
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        {facility.images.slice(1).map((img, imgIndex) => (
+                          <div key={img} className="rounded-lg overflow-hidden aspect-[4/3]">
+                            <img
+                              src={img}
+                              alt={`${facility.title} ${imgIndex + 2}`}
+                              className="w-full h-full object-cover"
+                            />
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   )}
                 </div>
