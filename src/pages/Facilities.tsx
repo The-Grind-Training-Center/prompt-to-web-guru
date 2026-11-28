@@ -30,7 +30,7 @@ const facilities = [
     images: [turfFieldWideImg.url, turfFieldBaseImg.url, turfFieldBase2Img.url, turfFieldScoreboardImg.url, fieldInUseAsset.url],
   },
   {
-    title: "MLB Pitching Tunnel & Pitching Lab",
+    title: "MLB-Style Pitching Tunnel",
     size: "Professional Grade",
     description: "Our MLB-style pitching tunnel and pitching lab are one dedicated training area for pitching and catching development. The professional-grade space combines a full-length tunnel, multiple mounds and bullpens with velocity tracking and video analysis to help athletes refine their mechanics.",
     features: ["MLB-style design", "Full-length tunnel", "Professional mound", "Dedicated training space", "Multiple mounds", "Velocity tracking", "Video analysis", "Mechanics training"],
