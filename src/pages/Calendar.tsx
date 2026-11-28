@@ -357,9 +357,6 @@ export default function Calendar() {
           <h1 className="font-heading text-5xl sm:text-6xl uppercase mb-6">
             Events <span className="text-primary">Calendar</span>
           </h1>
-          <p className="text-xl text-secondary-foreground/80 max-w-3xl">
-            Stay up to date with camps, clinics, tournaments, and special events happening at The Grind.
-          </p>
         </div>
       </section>
 
