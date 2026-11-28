@@ -351,10 +351,10 @@ export default function Calendar() {
   return (
     <Layout>
       {/* Hero */}
-      <section className="bg-secondary text-secondary-foreground section-padding">
+      <section className="bg-secondary text-secondary-foreground px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 lg:pt-14 pb-4">
         <div className="container-wide mx-auto">
           <span className="font-heading text-sm uppercase tracking-widest text-primary mb-2 block">Upcoming Events</span>
-          <h1 className="font-heading text-5xl sm:text-6xl uppercase mb-6">
+          <h1 className="font-heading text-5xl sm:text-6xl uppercase">
             Events <span className="text-primary">Calendar</span>
           </h1>
         </div>
