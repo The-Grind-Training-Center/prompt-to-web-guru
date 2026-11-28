@@ -81,7 +81,7 @@ export default function Facilities() {
       {/* Facilities Grid */}
       <section className="section-padding">
         <div className="container-wide mx-auto">
-          <div className="grid gap-16">
+          <div className="grid gap-12">
             {facilities.map((facility, index) => (
               <div
                 key={facility.title}
@@ -89,9 +89,9 @@ export default function Facilities() {
               >
                 <div className={index % 2 === 1 ? "lg:order-2" : ""}>
                   {facility.portraitGallery ? (
-                    <div className="grid grid-cols-2 gap-3">
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                       {facility.images.map((img, imgIndex) => (
-                        <div key={img} className={`rounded-lg overflow-hidden ${imgIndex === 0 ? "col-span-2 aspect-[4/3]" : "aspect-[2/3]"}`}>
+                        <div key={img} className={`rounded-lg overflow-hidden ${imgIndex === 0 ? "col-span-2 sm:col-span-4 aspect-[4/3] sm:aspect-video" : "aspect-[2/3]"}`}>
                           <img
                             src={img}
                             alt={`${facility.title} ${imgIndex + 1}`}
