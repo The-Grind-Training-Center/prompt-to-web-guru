@@ -12,7 +12,6 @@ import varsityBackstopFlyer from "@/assets/flyers/varsity-backstop.png";
 import proDefenseLabFlyer from "@/assets/flyers/pro-defense-lab.png";
 import winterWorkoutFlyer from "@/assets/flyers/winter-workout-program-2026.png.asset.json";
 import speedSchoolFlyer from "@/assets/flyers/speed-school-2026.png.asset.json";
-import thanksgivingCampFlyer from "@/assets/flyers/thanksgiving-camp-2026.png.asset.json";
 
 
 
@@ -20,11 +19,6 @@ const SCHEDULE_URL = "https://thegrindtrainingcenter.myesoftplanner.com/auth/log
 
 // Current programs, with the seasonal workout first.
 const campFlyers = [
-  {
-    title: "Thanksgiving 3-Day Camp",
-    image: thanksgivingCampFlyer.url,
-    registrationUrl: "https://thegrindtrainingcenter.myesoftplanner.com/api/dashboard/?camp_class_id=1dbed028-b7e1-4c8f-9073-ce2ce894edbc"
-  },
   {
     title: "Speed School",
     image: speedSchoolFlyer.url,
