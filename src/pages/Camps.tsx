@@ -12,6 +12,7 @@ import varsityBackstopFlyer from "@/assets/flyers/varsity-backstop.png";
 import winterWorkoutFlyer from "@/assets/flyers/winter-workout-program-2026.png.asset.json";
 import speedSchoolFlyer from "@/assets/flyers/speed-school-2026.png.asset.json";
 import firstStepFlyer from "@/assets/flyers/win-the-first-step-clinic-2026.png.asset.json";
+import winterSkillsFestFlyer from "@/assets/flyers/winter-skills-fest-2026.png.asset.json";
 
 
 
@@ -23,6 +24,11 @@ const campFlyers = [
     title: "Win the First Step Speed & Infield Clinic",
     image: firstStepFlyer.url,
     registrationUrl: ""
+  },
+  {
+    title: "Winter Skills Fest",
+    image: winterSkillsFestFlyer.url,
+    registrationUrl: SCHEDULE_URL
   },
   {
     title: "Speed School",
@@ -108,8 +114,8 @@ export default function Camps() {
                     {flyer.title}
                   </h3>
                   {flyer.registrationUrl ? (
-                    <p className="text-xs text-center text-primary mt-1 opacity-0 group-hover:opacity-100 transition-opacity">
-                      Click to Register →
+                    <p className={`text-xs text-center text-primary mt-1 ${flyer.title === "Winter Skills Fest" ? "" : "opacity-0 group-hover:opacity-100 transition-opacity"}`}>
+                      {flyer.title === "Winter Skills Fest" ? "Schedule Online →" : "Click to Register →"}
                     </p>
                   ) : (
                     <p className="text-xs text-center text-primary mt-1">
