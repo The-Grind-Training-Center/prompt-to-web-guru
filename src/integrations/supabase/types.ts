@@ -23,6 +23,7 @@ export type Database = {
           is_active: boolean | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -46,6 +47,7 @@ export type Database = {
           key: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           key: string
           value: string
@@ -77,6 +79,7 @@ export type Database = {
           utm_source: string | null
           wbraid: string | null
         }
+        ComputedFields: never
         Insert: {
           athlete_age: number
           created_at?: string
@@ -134,6 +137,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           age_range?: string | null
           created_at?: string
@@ -180,6 +184,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -221,6 +226,7 @@ export type Database = {
           id: string
           image_url: string
         }
+        ComputedFields: never
         Insert: {
           caption?: string | null
           category?: string | null
@@ -264,6 +270,7 @@ export type Database = {
           utm_source: string | null
           wbraid: string | null
         }
+        ComputedFields: never
         Insert: {
           athlete_age?: number | null
           created_at?: string
@@ -316,17 +323,18 @@ export type Database = {
       }
       pastdue_accounts: {
         Row: {
-          data: Json
+          data: NonNullable<Json>
           key: string
           sort: number
         }
+        ComputedFields: never
         Insert: {
-          data: Json
+          data: NonNullable<Json>
           key: string
           sort: number
         }
         Update: {
-          data?: Json
+          data?: NonNullable<Json>
           key?: string
           sort?: number
         }
@@ -337,6 +345,7 @@ export type Database = {
           id: number
           passkey_sha256: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           passkey_sha256: string
@@ -356,6 +365,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           by_name?: string
           key: string
