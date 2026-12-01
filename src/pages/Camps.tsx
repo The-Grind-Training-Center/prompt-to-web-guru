@@ -102,7 +102,7 @@ export default function Camps() {
                 rel={flyer.registrationUrl ? "noopener noreferrer" : undefined}
                 className="group block bg-card border border-border rounded-lg overflow-hidden card-hover transition-all duration-300 hover:shadow-xl hover:border-primary/50"
               >
-                  <div className={`${flyer.title === "Winter Workout Program" ? "aspect-[768/994]" : flyer.title === "Win the First Step Speed & Infield Clinic" ? "aspect-[494/640]" : flyer.title.includes("Backstop") || flyer.title.includes("Speed School") || flyer.title.includes("Thanksgiving") || flyer.title.includes("High School") || flyer.title.includes("Pro Defense") || flyer.title.includes("Big Leaguer") ? "aspect-[4/5]" : "aspect-square"} overflow-hidden`}>
+                  <div className={`${flyer.title === "Winter Workout Program" ? "aspect-[768/994]" : flyer.title === "Win the First Step Speed & Infield Clinic" ? "aspect-[494/640]" : flyer.title === "Winter Skills Fest" || flyer.title.includes("Backstop") || flyer.title.includes("Speed School") || flyer.title.includes("Thanksgiving") || flyer.title.includes("High School") || flyer.title.includes("Pro Defense") || flyer.title.includes("Big Leaguer") ? "aspect-[4/5]" : "aspect-square"} overflow-hidden`}>
                   <img 
                     src={flyer.image} 
                     alt={flyer.title}
