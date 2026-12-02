@@ -12,6 +12,7 @@ import antonShinhosterImg from "@/assets/coaches/anton-shinhoster.jpg";
 
 import edwinSedaImg from "@/assets/coaches/edwin-seda.jpg";
 import jaredJacksonImg from "@/assets/coaches/jared-jackson.png.asset.json";
+import kaitlynMurpheyImg from "@/assets/coaches/kaitlyn-murphey.png.asset.json";
 
 const SCHEDULE_URL = "https://thegrindtrainingcenter.myesoftplanner.com/auth/login";
 
@@ -116,6 +117,19 @@ const staff = [
     ],
     bio: "Jared brings championship sprinting experience and 14 years of baseball to The Grind Training Center. At Rowlett High School, he was a Texas Class 5A track and field champion, with personal bests of 10.53 seconds in the 100 meters and 21.61 seconds in the 200 meters. He earned a track scholarship to OBU, where he was a member of the team that won the 2013 indoor track and field national championship. As a catcher, second baseman, and outfielder, Jared learned firsthand how much a quick first step matters on the diamond. He brings that experience to his speed training at The Grind, helping athletes develop quicker starts and put their speed to work in game situations.",
     image: jaredJacksonImg.url
+  },
+  {
+    name: "Kaitlyn Murphey",
+    title: "Hitting & Fielding Instructor",
+    positions: ["Hitting", "Fielding", "Position-Specific Training", "Game IQ"],
+    highlights: [
+      "Oklahoma City University alum",
+      "2022 National Champion",
+      "2022 All-American",
+      "2022 All-Region"
+    ],
+    bio: "Kaitlyn is an Oklahoma City University alum and a 2022 National Champion who earned both All-American and All-Region honors that same year. She teaches hitting development and offers position-specific training, with a focus on game IQ and approach. Kaitlyn is passionate about building confidence and consistency in every young athlete she works with.",
+    image: kaitlynMurpheyImg.url
   },
 ];
 
