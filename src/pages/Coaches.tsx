@@ -13,6 +13,7 @@ import antonShinhosterImg from "@/assets/coaches/anton-shinhoster.jpg";
 import edwinSedaImg from "@/assets/coaches/edwin-seda.jpg";
 import jaredJacksonImg from "@/assets/coaches/jared-jackson.png.asset.json";
 import kaitlynMurpheyImg from "@/assets/coaches/kaitlyn-murphey.png.asset.json";
+import mariaScopinoImg from "@/assets/coaches/maria-scopino.png.asset.json";
 
 const SCHEDULE_URL = "https://thegrindtrainingcenter.myesoftplanner.com/auth/login";
 
@@ -130,6 +131,19 @@ const staff = [
     ],
     bio: "Kaitlyn is an Oklahoma City University alum and a 2022 National Champion who earned both All-American and All-Region honors that same year. She teaches hitting development and offers position-specific training, with a focus on game IQ and approach. Kaitlyn is passionate about building confidence and consistency in every young athlete she works with.",
     image: kaitlynMurpheyImg.url
+  },
+  {
+    name: "Maria Scopino",
+    title: "Soccer Trainer",
+    positions: ["Soccer", "Footwork", "Game IQ", "Small-Group Training"],
+    highlights: [
+      "Dodge City and MACU alum",
+      "Experienced group trainer",
+      "Small-group training for female athletes",
+      "Focus on footwork, game IQ, and approach"
+    ],
+    bio: "Maria is a Dodge City and MACU alum and an experienced group trainer. She focuses on small groups of female athletes, helping them develop their footwork, game IQ, and approach to soccer. Maria is passionate about building confidence and consistency in every young female athlete she trains.",
+    image: mariaScopinoImg.url
   },
 ];
 
