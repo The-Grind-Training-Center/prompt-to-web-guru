@@ -11,8 +11,6 @@ import shaneBaileyImg from "@/assets/coaches/shane-bailey.jpg";
 import antonShinhosterImg from "@/assets/coaches/anton-shinhoster.jpg";
 
 import edwinSedaImg from "@/assets/coaches/edwin-seda.jpg";
-import kyleKingImg from "@/assets/coaches/kyle-king.png";
-import shaunaWalkerImg from "@/assets/coaches/shauna-walker.png";
 import jaredJacksonImg from "@/assets/coaches/jared-jackson.png.asset.json";
 
 const SCHEDULE_URL = "https://thegrindtrainingcenter.myesoftplanner.com/auth/login";
@@ -92,18 +90,6 @@ const staff = [
     image: antonShinhosterImg
   },
   {
-    name: "Kyle King",
-    title: "Baseball Instructor",
-    positions: ["Hitting", "Fielding", "Pitching"],
-    highlights: [
-      "Former collegiate athlete at Wichita State",
-      "16+ years of coaching experience",
-      "32 years of expertise in the sports industry"
-    ],
-    bio: "Former collegiate athlete at Wichita State with over 16 years of coaching experience, working with athletes ages 5 to 18. Brings 32 years of expertise in the sports industry, combining on-field knowledge with a lifelong passion for athletic development and mentorship.",
-    image: kyleKingImg
-  },
-  {
     name: "Edwin Seda",
     title: "Baseball Instructor",
     positions: ["Hitting", "Fielding", "Pitching"],
@@ -130,17 +116,6 @@ const staff = [
     ],
     bio: "Jared brings championship sprinting experience and 14 years of baseball to The Grind Training Center. At Rowlett High School, he was a Texas Class 5A track and field champion, with personal bests of 10.53 seconds in the 100 meters and 21.61 seconds in the 200 meters. He earned a track scholarship to OBU, where he was a member of the team that won the 2013 indoor track and field national championship. As a catcher, second baseman, and outfielder, Jared learned firsthand how much a quick first step matters on the diamond. He brings that experience to his speed training at The Grind, helping athletes develop quicker starts and put their speed to work in game situations.",
     image: jaredJacksonImg.url
-  },
-  {
-    name: "Shauna Walker",
-    title: "CSR / Admin",
-    positions: ["Customer Service", "Administration"],
-    highlights: [
-      "Customer Service Representative",
-      "Facility Administration"
-    ],
-    bio: "Shauna serves as a Customer Service Representative and Administrator at The Grind, helping members and families with scheduling, account questions, and day-to-day facility operations.",
-    image: shaunaWalkerImg
   },
 ];
 
