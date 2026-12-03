@@ -241,6 +241,9 @@ const staticEvents: StaticEvent[] = [
     type: "Camp",
     registrationUrl: "https://thegrindtrainingcenter.myesoftplanner.com/api/dashboard/?camp_class_id=1dbed028-b7e1-4c8f-9073-ce2ce894edbc",
   })),
+  // Winter Skills Fest (girls soccer camp) - Saturday, Dec 19
+  { title: "Winter Skills Fest (U7-U9)", date: "2026-12-19", startTime: "10:00 AM", endTime: "12:00 PM", location: "The Grind Training Center", type: "Camp", registrationUrl: SCHEDULE_URL, description: "Girls soccer camp, ages U7 to U9" },
+  { title: "Winter Skills Fest (U10-U13)", date: "2026-12-19", startTime: "2:00 PM", endTime: "4:00 PM", location: "The Grind Training Center", type: "Camp", registrationUrl: SCHEDULE_URL, description: "Girls soccer camp, ages U10 to U13" },
   // Speed School - Tuesdays and Thursdays, Nov 17 to Dec 17
   ...["2026-11-17", "2026-11-19", "2026-11-24", "2026-12-01", "2026-12-03", "2026-12-08", "2026-12-10", "2026-12-15", "2026-12-17"].flatMap((date): StaticEvent[] => [
     { title: "Junior Speed School", date, startTime: "6:00 PM", endTime: "7:00 PM", location: "The Grind Training Center", type: "Training", registrationUrl: "", description: "Registration coming soon" },
