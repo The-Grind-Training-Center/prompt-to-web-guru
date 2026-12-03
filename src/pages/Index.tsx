@@ -74,8 +74,8 @@ const services = [
 ];
 
 const winterHours = [
-  { day: "Monday", hours: "12–9 PM" },
-  { day: "Tuesday–Thursday", hours: "12–9 PM" },
+  { day: "Monday", hours: "1-9 PM" },
+  { day: "Tuesday–Thursday", hours: "1-9 PM" },
   { day: "Friday", hours: "2–8 PM" },
   { day: "Saturday", hours: "10–5 PM" },
   { day: "Sunday", hours: "11–8 PM" },

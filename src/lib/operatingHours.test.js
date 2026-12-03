@@ -12,8 +12,8 @@ const minutes = (time) => {
 };
 
 describe("facility operating hours", () => {
-  test.each(["Monday", "Tuesday", "Wednesday", "Thursday"])("%s opens at noon and closes at 9 PM", (day) => {
-    expect(minutes(forDay(day).opens)).toBe(12 * 60);
+  test.each(["Monday", "Tuesday", "Wednesday", "Thursday"])("%s opens at 1 PM and closes at 9 PM", (day) => {
+    expect(minutes(forDay(day).opens)).toBe(13 * 60);
     expect(minutes(forDay(day).closes)).toBe(21 * 60);
   });
   test("Friday opens at 2 PM and closes at 8 PM", () => {
